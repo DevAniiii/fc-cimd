@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/DevAniiii/fc-cimd@main/plain.json","client_name":"CIMD Probe","redirect_uris":["http://127.0.0.1:8899/cb"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"personal:read company:read documents:write funding:write"}
